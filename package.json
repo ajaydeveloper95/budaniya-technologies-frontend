@@ -3,7 +3,7 @@
   "scripts": {
     "build": "next build",
     "dev": "next dev -p 3089",
-    "start": "next start -p 3089"
+    "start": "next start -H 127.0.0.1 -p 3089"
   },
   "dependencies": {
     "@material-tailwind/react": "^2.1.10",
